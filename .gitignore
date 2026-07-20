@@ -1,0 +1,16 @@
+# Entorno virtual
+venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Carpeta de descargas generada por la aplicación
+Descargas_YouTube/
+
+# Configuración de VS Code
+.vscode/
